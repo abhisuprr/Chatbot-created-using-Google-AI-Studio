@@ -1,0 +1,5 @@
+{
+  "name": "Piko AI Chatbot",
+  "description": "A sleek, mobile-responsive AI assistant with real-time chat and text-to-speech capabilities.",
+  "requestFramePermissions": ["microphone"]
+}
